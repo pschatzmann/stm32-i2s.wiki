@@ -11,4 +11,6 @@ lib_deps =
 
 debug_tool = stlink
 upload_protocol = stlink
+monitor_speed = 115200
+
 ```
