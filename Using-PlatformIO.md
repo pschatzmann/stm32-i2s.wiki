@@ -1,4 +1,4 @@
-Here is an example platformio.ini file:
+Here is an example platformio.ini file, that I used to run and debug the solution:
 
 ```
 [env:blackpill_f411ce]
