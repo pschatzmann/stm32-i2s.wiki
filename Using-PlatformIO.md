@@ -14,3 +14,4 @@ upload_protocol = stlink
 monitor_speed = 115200
 
 ```
+Currently the solution is working in Arduino but not with PlatformIO / Arduino! __Any help will be appreciated__...
